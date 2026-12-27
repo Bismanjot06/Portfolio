@@ -1,0 +1,265 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  min-height: 640px;
+  overflow: hidden;
+  background: #18181e;
+}
+
+/* 3D Canvas */
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Gradients */
+.gradientBottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 38%;
+  background: linear-gradient(to top, rgba(24, 24, 30, 0.95), transparent);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.gradientTop {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 20%;
+  background: linear-gradient(to bottom, rgba(24, 24, 30, 0.7), transparent);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Technical Spec Badge */
+.specBadge {
+  position: absolute;
+  top: 84px;
+  left: clamp(20px, 4.5vw, 70px);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: rgba(255, 248, 240, 0.45);
+  text-transform: uppercase;
+}
+
+.specDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+/* Fallback background */
+.fallbackBg {
+  width: 100%;
+  height: 100%;
+  background: #18181e;
+  position: relative;
+  overflow: hidden;
+}
+
+.fallbackGrid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 248, 240, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 248, 240, 0.04) 1px, transparent 1px);
+  background-size: 60px 60px;
+}
+
+.fallbackGlow {
+  position: absolute;
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(146, 20, 12, 0.2) 0%, transparent 70%);
+}
+
+/* Cursor hint */
+.cursorHint {
+  position: absolute;
+  top: 84px;
+  right: clamp(20px, 4.5vw, 70px);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: rgba(255, 248, 240, 0.45);
+  text-transform: uppercase;
+}
+
+.hintArrow {
+  color: var(--accent);
+  transition: transform 0.2s ease;
+}
+
+/* Name block */
+.nameBlock {
+  position: absolute;
+  bottom: clamp(60px, 10vh, 120px);
+  left: clamp(20px, 4.5vw, 70px);
+  z-index: 3;
+}
+
+.editorialSub {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: clamp(64px, 10.5vw, 150px);
+  line-height: 0.88;
+  color: var(--bg);
+  letter-spacing: 0.02em;
+}
+
+/* Role block */
+.roleBlock {
+  position: absolute;
+  bottom: clamp(60px, 10vh, 120px);
+  right: clamp(20px, 4.5vw, 70px);
+  text-align: right;
+  z-index: 3;
+}
+
+.roleLabel {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: rgba(255, 248, 240, 0.4);
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.roleWrapper {
+  height: 32px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.role {
+  font-size: clamp(12px, 1.3vw, 15px);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--bg);
+  text-transform: uppercase;
+  display: block;
+}
+
+/* Scroll indicator */
+.scrollIndicator {
+  position: absolute;
+  bottom: clamp(16px, 3vh, 32px);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  z-index: 3;
+}
+
+.scrollLabel {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: rgba(255, 248, 240, 0.4);
+  text-transform: uppercase;
+}
+
+.scrollArrow {
+  font-size: 14px;
+  color: var(--accent);
+  display: block;
+}
+
+/* Object label in center HUD */
+.objectLabel {
+  position: absolute;
+  top: 14%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(30, 30, 36, 0.92);
+  color: var(--bg);
+  border: 1px solid var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+  padding: 8px 18px;
+  border-radius: 100px;
+  pointer-events: none;
+  backdrop-filter: blur(8px);
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.objectDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* Global 3D desk tag styles */
+:global(.desk-tag) {
+  background: rgba(24, 24, 30, 0.94);
+  color: #fff8f0;
+  border: 1px solid #92140c;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  padding: 5px 12px;
+  border-radius: 100px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.5);
+  backdrop-filter: blur(6px);
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .canvas {
+    opacity: 0.65;
+  }
+
+  .name {
+    font-size: clamp(52px, 14vw, 84px);
+  }
+
+  .roleBlock {
+    bottom: clamp(70px, 12vh, 120px);
+  }
+
+  .cursorHint, .specBadge {
+    display: none;
+  }
+}

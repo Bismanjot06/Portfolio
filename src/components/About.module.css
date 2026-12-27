@@ -1,0 +1,146 @@
+.about {
+  padding: clamp(100px, 14vw, 180px) 0;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(40px, 6vw, 100px);
+  align-items: start;
+}
+
+/* Background large number */
+.bgNumber {
+  position: absolute;
+  font-family: var(--font-display);
+  font-size: clamp(160px, 22vw, 320px);
+  color: var(--off-white);
+  line-height: 1;
+  top: -40px;
+  right: -20px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+}
+
+/* Left column */
+.left {
+  position: relative;
+  z-index: 1;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(72px, 10vw, 140px);
+  line-height: 0.9;
+  letter-spacing: 0.02em;
+  margin-bottom: clamp(32px, 4vw, 56px);
+}
+
+.statement {
+  font-size: clamp(22px, 2.5vw, 34px);
+  font-weight: 500;
+  line-height: 1.3;
+  margin-bottom: clamp(24px, 3vw, 40px);
+  max-width: 520px;
+}
+
+.body {
+  font-size: clamp(15px, 1.1vw, 17px);
+  font-weight: 300;
+  line-height: 1.75;
+  color: #444;
+  margin-bottom: 20px;
+  max-width: 480px;
+}
+
+/* Right column — metadata */
+.right {
+  position: relative;
+  z-index: 1;
+  padding-top: clamp(100px, 12vw, 160px);
+}
+
+.metaRow {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.metaRow:first-child {
+  border-top: 1px solid var(--border);
+}
+
+.metaLabel {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.metaValue {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.metaLink {
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.metaLink:hover { opacity: 0.5; }
+
+/* Status indicator */
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  display: block;
+  animation: pulse 2s ease infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.statusText {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .bgNumber {
+    font-size: clamp(100px, 28vw, 180px);
+    top: -20px;
+    right: -10px;
+  }
+
+  .right {
+    padding-top: 0;
+  }
+}

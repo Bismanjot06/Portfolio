@@ -1,0 +1,161 @@
+.portrait {
+  padding: clamp(90px, 13vw, 170px) 0;
+  background: var(--off-white);
+  overflow: hidden;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: clamp(36px, 5vw, 64px);
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 7vw, 100px);
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+/* Card Container */
+.imageCardContainer {
+  position: relative;
+  width: clamp(280px, 32vw, 420px);
+  margin: 0 auto;
+  background: #141419;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(30, 30, 36, 0.18);
+  border: 1px solid rgba(255, 248, 240, 0.1);
+  will-change: transform;
+}
+
+/* Film header bar */
+.filmHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 16px;
+  background: #0f0f13;
+  border-bottom: 1px solid rgba(255, 248, 240, 0.08);
+  font-family: monospace;
+  font-size: 9px;
+  color: rgba(255, 248, 240, 0.45);
+  letter-spacing: 0.12em;
+}
+
+/* Canvas viewport */
+.canvasFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5 / 7;
+  overflow: hidden;
+  background: #141419;
+}
+
+.artWrapper {
+  width: 100%;
+  height: 100%;
+}
+
+/* Hover pill */
+.hoverPill {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--text);
+  color: var(--bg);
+  border: 1px solid var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  border-radius: 100px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.hoverDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--accent);
+}
+
+/* Film footer */
+.filmFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #0f0f13;
+  border-top: 1px solid rgba(255, 248, 240, 0.08);
+}
+
+.metaLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.portraitTitle {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--bg);
+  text-transform: uppercase;
+}
+
+.portraitSub {
+  font-size: 10px;
+  color: rgba(255, 248, 240, 0.45);
+}
+
+/* Switcher dots */
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 248, 240, 0.2);
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.25s;
+}
+
+.dotActive {
+  background: var(--accent);
+  transform: scale(1.3);
+}
+
+/* Bottom descriptor */
+.descriptor {
+  text-align: center;
+  margin-top: clamp(32px, 4vw, 56px);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  text-transform: uppercase;
+}

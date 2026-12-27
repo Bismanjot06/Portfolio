@@ -1,0 +1,118 @@
+.work {
+  padding: clamp(90px, 13vw, 170px) 0;
+  background: var(--bg);
+  position: relative;
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: clamp(48px, 6vw, 84px);
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.labelSub {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(56px, 8.5vw, 120px);
+  letter-spacing: 0.02em;
+  line-height: 0.95;
+}
+
+/* Category Filter Tabs */
+.filterPills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  cursor: pointer;
+  transition: all 0.25s;
+  text-transform: uppercase;
+}
+
+.filterBtn:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.filterActive {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.cta {
+  margin-top: clamp(48px, 6vw, 84px);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.githubLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--text);
+  padding: 12px 20px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--off-white);
+  transition: all 0.25s;
+}
+
+.githubLink:hover {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+  transform: translateY(-2px);
+}
+
+.githubArrow {
+  color: var(--accent);
+  font-size: 14px;
+  transition: transform 0.2s ease;
+}
+
+.githubLink:hover .githubArrow {
+  transform: translate(2px, -2px);
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cta {
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,86 @@
+.cursorContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 999999;
+  transition: opacity 0.15s ease;
+}
+
+.dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background-color: var(--accent);
+  border-radius: 50%;
+  pointer-events: none;
+  translate: -50% -50%;
+  transition: opacity 0.2s ease, scale 0.2s ease;
+}
+
+.dotHidden {
+  opacity: 0;
+  scale: 0;
+}
+
+.ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid rgba(146, 20, 12, 0.45);
+  background: rgba(255, 248, 240, 0.06);
+  backdrop-filter: blur(2px);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  translate: -50% -50%;
+  transition: width 0.25s cubic-bezier(0.25, 0.1, 0.25, 1),
+              height 0.25s cubic-bezier(0.25, 0.1, 0.25, 1),
+              border-color 0.2s ease,
+              background-color 0.2s ease,
+              border-radius 0.25s ease;
+}
+
+/* Hovering links/buttons */
+.ring.pointer {
+  width: 48px;
+  height: 48px;
+  border-color: var(--accent);
+  background: rgba(146, 20, 12, 0.12);
+}
+
+/* Hovering projects or visuals showing text label */
+.ring.text {
+  width: auto;
+  min-width: 80px;
+  height: 32px;
+  padding: 0 14px;
+  border-radius: 100px;
+  background: var(--text);
+  border: 1px solid var(--accent);
+  box-shadow: 0 8px 24px rgba(30, 30, 36, 0.35);
+}
+
+.label {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--bg);
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+@media (pointer: coarse) {
+  .cursorContainer {
+    display: none !important;
+  }
+}
